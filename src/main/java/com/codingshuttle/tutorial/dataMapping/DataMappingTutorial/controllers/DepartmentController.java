@@ -29,6 +29,7 @@ public class DepartmentController {
                                                       @PathVariable Long employeeId) {
         return departmentService.assignManagerToDepartment(departmentId, employeeId);
     }
+    
 
     @GetMapping(path = "/assignedDepartmentOfManager/{employeeId}")
     public DepartmentEntity getAssignedDepartmentOfManager( @PathVariable Long employeeId) {
